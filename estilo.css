@@ -1,0 +1,4 @@
+:root{color-scheme:light dark;--fondo:#fff;--texto:#1d1d1f;--suave:#555}
+@media (prefers-color-scheme:dark){:root{--fondo:#16161a;--texto:#ececf1;--suave:#a8a8b3}}
+body{background:var(--fondo);color:var(--texto);font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;max-width:720px;margin:0 auto;padding:32px 16px}
+h1{font-size:28px;margin:0 0 8px}h2{font-size:20px;margin-top:28px}p,li{color:var(--texto)}small,.pie{color:var(--suave)}a{color:inherit}
